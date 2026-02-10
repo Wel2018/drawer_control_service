@@ -9,7 +9,11 @@ from port import SERIAL_PORT, BAUDRATE, FRAME_HEAD, FRAME_TAIL, send_serial_comm
 from model import drawer_state, DrawerCommand, DrawerResponse, DrawerID
 
 
-app = FastAPI(title="Drawer Control Service", version="1.0.0")
+app = FastAPI(
+    title="Drawer Control Service", 
+    version="1.0.1", 
+    description="支持人为干预的抽屉控制服务",
+)
 
 
 # ======================
